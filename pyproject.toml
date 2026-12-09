@@ -9,7 +9,7 @@ description = "Open-source analytics for Indian mutual fund investors and adviso
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Sumit Aggarwal" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 keywords = ["mutual funds", "india", "amfi", "swp", "xirr", "retirement", "finance"]
 classifiers = [

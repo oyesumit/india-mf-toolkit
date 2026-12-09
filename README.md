@@ -15,7 +15,7 @@ Most retirement and portfolio tools are US-centric or locked inside paid platfor
 | `portfolio` | Weighted fund overlap, overlap matrix, sector / market-cap / stock look-through |
 | `amfi` | Parse and fetch AMFI's daily `NAVAll.txt`, search schemes |
 
-No third-party dependencies. Python 3.9+.
+No third-party dependencies. Python 3.10+.
 
 ## Install
 
