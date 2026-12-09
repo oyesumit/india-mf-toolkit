@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "india-mf-toolkit"
+version = "0.1.0"
+description = "Open-source analytics for Indian mutual fund investors and advisors: SWP/retirement sustainability, XIRR, fund overlap, look-through and AMFI NAV data."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Sumit Aggarwal" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["mutual funds", "india", "amfi", "swp", "xirr", "retirement", "finance"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Office/Business :: Financial :: Investment",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Intended Audience :: Developers",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/oyesumit/india-mf-toolkit"
+Issues = "https://github.com/oyesumit/india-mf-toolkit/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/india_mf_toolkit"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
